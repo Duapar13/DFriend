@@ -1,0 +1,17 @@
+name: DFriend
+version: '${project.version}'
+main: com.duapar.dfriend.DFriend
+api-version: '26.1'
+author: Duapar
+description: Liste d'amis persistante avec notifications de connexion/déconnexion - distinct des messages privés déjà gérés par DChat.
+softdepend: [DAPI]
+
+permissions:
+  dfriend.use:
+    description: Autorise à gérer sa liste d'amis.
+    default: true
+
+commands:
+  friend:
+    description: Gère ta liste d'amis.
+    usage: /friend add <joueur>|accept|deny|remove <joueur>|list
